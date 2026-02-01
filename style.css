@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    padding: 40px;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+#count {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#error {
+    color: red;
+    display: none;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 8px 20px;
+    margin-right: 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#clearBtn {
+    display: none;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+}
